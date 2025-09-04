@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>⚽ Soccer Career Generator — Ultra</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>⚽ Soccer Career Generator — Ultra</h1>
+  <div class="sub">Spin a <span class="kbd">weighted</span> football life: early choices bias later outcomes.</div>
+
+  <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+  <div class="step-counter" id="stepCounter">Preparing…</div>
+
+  <div class="wheel-container">
+    <div class="wheel-wrapper hidden" id="currentWheel">
+      <div class="wheel-title" id="wheelTitle">—</div>
+      <div class="pointer"></div>
+      <div class="wheel" id="wheel">
+        <!-- canvas will be auto-sized by JS; initial size is harmless -->
+        <canvas id="wheelCanvas" width="452" height="452" style="width:452px;height:452px;border-radius:50%"></canvas>
+        <div class="center-circle"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="result-display hidden" id="resultDisplay">Ready to spin!</div>
+
+  <div class="controls">
+    <button class="btn btn-primary" id="spinBtn">🎯 Spin</button>
+    <button class="btn btn-secondary hidden" id="nextBtn">Next ➡️</button>
+    <button class="btn btn-ghost" id="toggleSoundBtn">🔊 Sound: On</button>
+  </div>
+
+  <div id="summary"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
